@@ -1,5 +1,3 @@
-# Preguntas para el Cliente
-
 ## Creación de Usuarios
 1. ¿La creación de usuarios para los colaboradores va enfocada a personas físicas o morales?
 2. Dada la respuesta anterior, ¿qué tan fácil debería ser la creación de usuarios? 
